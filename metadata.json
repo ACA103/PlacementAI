@@ -1,0 +1,6 @@
+{
+  "name": "PlacementPro AI",
+  "description": "AI-powered 15-day Indian campus placement preparation platform with Python DSA runner, SQL sandbox, 500+ technical MCQs, adaptive AI interviewer, resume analyzer, and mock OAs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
